@@ -18,6 +18,8 @@ const perToken = (price, decimals) => (Number(price) * 10 ** ((decimals ?? 18) -
 const bitsOf = (hex, n) => unpackBits(hexToBytes(hex || "0x"), n);
 const SIG = ["DROP", "RISE", "STOP-LOSS"];
 const LEVEL = ["out", "low", "medium", "high"];
+// Fund.rebalance skips any move smaller than 1% of the fund or 1 USDG (MIN_TRADE), whichever is larger
+const minMove = (navBefore) => { const d = (BigInt(navBefore) * 100n) / 10_000n; return d < 1_000_000n ? 1_000_000n : d; };
 
 // The app routes with the URL hash (#/fund/…), so in-page "#lab" links must scroll, not navigate.
 const jump = (id) => (e) => { e.preventDefault(); document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" }); };
@@ -193,7 +195,9 @@ function LogItem({ r, f }) {
         })}
         {sum === 0 && <div style={{ margin: "6px 0" }}>→ The chip moved the whole fund to cash.</div>}
         <div className="muted" style={{ marginTop: 8, fontSize: 14 }}>
-          {r.trades.length ? r.trades.map((t, k) => <div key={k}>Swapped {amt(t.tokenIn, t.amountIn)} for {amt(t.tokenOut, t.amountOut)}</div>) : "No trades needed: already on target."}
+          {r.trades.length
+            ? r.trades.map((t, k) => <div key={k}>Swapped {amt(t.tokenIn, t.amountIn)} for {amt(t.tokenOut, t.amountOut)}</div>)
+            : `No trades: each move toward the target was under ${usd(minMove(r.navBefore))}, and the fund skips trades that small.`}
         </div>
         <div className="mono" style={{ marginTop: 6 }}>FUND SIZE {usd(r.navBefore)} → {usd(r.navAfter)}</div>
       </div>
