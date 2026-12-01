@@ -56,4 +56,4 @@ Three things set it apart:
 - GitHub: https://github.com/neromtoobad/sworn
 - Website: https://sworn.nerom.site
 - Project X account: @swornfund (once created)
-- Demo video: (after recording)
+- Demo video: https://youtu.be/tn4S-4Q7I-g (2:30, Simplified Chinese subtitles burned in)

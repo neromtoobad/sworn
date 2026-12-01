@@ -6,7 +6,7 @@ Built for **X Layer TapeOut Accelerate** (Oct 16 – Dec 7 2026). This repo star
 
 > **Name:** Sworn was built under the working name **Fundry** and renamed on Nov 26 2026. Contracts deployed before the rename keep that name on chain: the factory is `FundryFactory`, and the TapeOut processor is named "Fundry" with transistor symbol `FNDRY`. Same contracts, same addresses; only the brand changed.
 
-**App:** https://sworn.nerom.site · **For judges:** [JUDGES.md](JUDGES.md) (5-minute checks and the judging criteria answered) · **Mainnet proof:** [evidence/](evidence/mainnet-v2-2026-11-24.json) · **Demo video:** recorded before submission (≤ 3 min), link goes here
+**App:** https://sworn.nerom.site · **For judges:** [JUDGES.md](JUDGES.md) (5-minute checks and the judging criteria answered) · **Mainnet proof:** [evidence/](evidence/mainnet-v2-2026-11-24.json) · **Demo video (2:30, Chinese subtitles):** https://youtu.be/tn4S-4Q7I-g
 
 ## Three things you can only do on Sworn
 
@@ -47,7 +47,7 @@ Demo funds launched on mainnet (each one is a TapeOut circuit on the Sworn proce
 | AI + Market, Safer (fork of AI + Market) | NVDA, SPY | #9, 45 own gates + chip #5 via REF | [`0xa0E934066bF5abf29F1AB13128B77c2822a15000`](https://www.oklink.com/xlayer/address/0xa0E934066bF5abf29F1AB13128B77c2822a15000) |
 | Moonshot, Steady (fork of SpaceX Moonshot) | SPCX, SPY | #10, 28 own gates + chip #8 via REF | [`0x67Bc068C933A3b6aC8a22cBc6E4fe1F1165E0d5C`](https://www.oklink.com/xlayer/address/0x67Bc068C933A3b6aC8a22cBc6E4fe1F1165E0d5C) |
 
-The demo funds start empty: putting money in and rebalancing trade real tokens, so we leave that to real investors. Everything else above was done on mainnet.
+These demo funds start empty. Real money is in "Ai" ([`0xCE90…e573`](https://www.oklink.com/xlayer/address/0xCE9078db8ead5035D8200ca111a1a6d2D939e573), chip #12), launched from the app on Dec 1: 1 USDG and 2 USDG deposited from two wallets, and Rebalance #1 run on chain (no swap, because each leg was under the 1 USDG minimum trade). Everything above was done on mainnet.
 
 **Oracle note.** The BTC and ETH pools kept only 100 price observations, less than the 30-minute TWAP window on such busy pools, so `price()` reverted with `OLD`. We raised both pools to 1,801 observations with Uniswap's permissionless `increaseObservationCardinalityNext` (BTC pool `0x520F…5b76`, ETH pool `0x6E18…F6D5`); the app shows "price not ready" for a pool until it has 30 minutes of history, and withdrawals never need a price.
 
