@@ -33,7 +33,7 @@ Three things set it apart:
 - **REF:** forks are built by REF'ing the parent's chip; the factory checks the REF points at the parent and is fed the fund's own inputs. The first REF circuits on X Layer.
 - **Circuit NFTs:** the fee right is `ownerOf(circuitId)`, so the NFT is a sellable strategy.
 - **Own processor:** `FundryFactory` creates the Sworn processor through the TapeOut factory (BEM deploy fee) and burns Sworn transistors on every launch.
-- **DeWEB:** the full app is published on chain as `tape://1.2.445.tape` (https://1-2-445.tapekit.org/), stored in fund #1's circuit container `0xE59459AB06C8A6166a8620cffc6cfFea3De7fF4B` by `scripts/deweb-publish.mjs`. sworn.nerom.site serves the same build.
+- **DeWEB:** the full app is published on chain as `tape://1.2.445.tape` (https://1-2-445.tapekit.org/), stored in fund #1's circuit container `0xE59459AB06C8A6166a8620cffc6cfFea3De7fF4B` by `scripts/deweb-publish.mjs`. It is also served through the FabX DeWEB gateway (https://r1-e59459ab06c8a6166a8620cffc6cffea3de7ff4b-deweb.fabx.tech/). sworn.nerom.site serves the same build; the DeWEB copy was last updated Dec 1.
 - **X Layer:** xStocks / USDG Uniswap V3 pools for prices (TWAP) and trades.
 
 ## Target users and how we reach them
@@ -50,10 +50,10 @@ Three things set it apart:
 - Funds rebalance every period, so the product is used continuously, not once.
 
 ## Team background
-(fill in)
+Solo builder: nerom (Nigeria), a mechatronics engineer and AI-native builder who ships full products by directing AI coding agents. Nine hackathon wins so far, including 1st place at Canteen x Circle (Syncly) and 2nd at Tatum x Walrus (Hindsight), with projects on 19 blockchains. This is my second build on TapeOut: I made NAND Arena, an on-chain bot league, for the Genesis Transistor hackathon. Sworn was built from scratch for Accelerate (repo started Nov 17).
 
 ## Links
 - GitHub: https://github.com/neromtoobad/sworn
 - Website: https://sworn.nerom.site
-- Project X account: @swornfund (once created)
+- Project X account: https://x.com/Swornfund
 - Demo video: https://youtu.be/tn4S-4Q7I-g (2:30, Simplified Chinese subtitles burned in)

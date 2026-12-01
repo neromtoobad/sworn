@@ -12,7 +12,20 @@
   "files": 18,
   "bytes": 1320759,
   "transactions": 67,
-  "cost": { "openFeeOKB": "0.08", "gasOKB": "0.005999774319988701" },
+  "cost": {
+    "openFeeOKB": "0.08",
+    "gasOKB": "0.005999774319988701"
+  },
   "verified": "18/18 files match on-chain SHA-256; activation live until 2027-11-22",
-  "checked": "Nov 27 2026: home page, league (6 funds read from chain) and a fund page load on the gateway"
+  "checked": "Nov 27 2026: home page, league (6 funds read from chain) and a fund page load on the gateway",
+  "updates": [
+    {
+      "date": "2026-12-01",
+      "why": "decision log explains no-trade rebalances (commit 286ae9f)",
+      "files": 18,
+      "transactions": 33,
+      "gasOKB": "0.003277336523866818",
+      "lastTx": "0xab737ca782d72838e144cb00e695d1214ede89be80abb040e9d719bbaad93eec"
+    }
+  ]
 }
