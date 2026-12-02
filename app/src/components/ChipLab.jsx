@@ -77,7 +77,7 @@ export default function ChipLab({ f, live, parents, initialMode = "now", bare = 
       <div className="sect-head" style={{ marginBottom: 18 }}>
         {bare ? <h3 style={{ margin: 0 }}>{f.name} · chip #{String(f.circuitId)}</h3> : (
         <div>
-          <span className="kick">Chip Lab</span>
+          <span className="kick">Chip Lab <span className="zh">芯片实验室</span></span>
           <h2 style={{ marginTop: 12 }}>Move the prices. Watch the chip decide.</h2>
           <p className="muted" style={{ margin: 0, maxWidth: 640 }}>
             This is the fund’s real circuit, read from X Layer. Every change below runs it gate by gate in your browser, then asks

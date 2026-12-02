@@ -32,8 +32,9 @@ export default function League() {
       <section className="stage home-hero">
         <div className="scene" aria-hidden />
         <div className="reveal">
-          <span className="kick">Stock funds · rules on a TapeOut chip</span>
+          <span className="kick">Stock funds · rules on a TapeOut chip <span className="zh">代币化股票基金</span></span>
           <h1 className="hero">Launch a stock fund.<br />Its rules are <em>etched in a&nbsp;chip.</em></h1>
+          <p className="zh-hero">发起一只股票基金，规则刻进芯片，上线后谁也改不了。</p>
           <p className="lede">
             Pick up to four tokenized stocks on X Layer and write the rules in plain words, like “if NVDA falls 5%, cut it
             to half”. Sworn etches them into a TapeOut circuit, so nobody can change them after launch, not even you.
@@ -57,7 +58,7 @@ export default function League() {
       <section className="sect" id="league">
         <div className="sect-head">
           <div>
-            <span className="kick">The league</span>
+            <span className="kick">The league <span className="zh">基金排行榜</span></span>
             <h2 style={{ marginTop: 12 }}>Every fund, ranked.</h2>
             <p>Ranked by return since launch. Each one is a chip on the Sworn processor; open a fund to read its rules and every decision it made.</p>
           </div>
@@ -106,7 +107,7 @@ export default function League() {
       <section className="sect" id="how">
         <div className="sect-head">
           <div>
-            <span className="kick">How it works</span>
+            <span className="kick">How it works <span className="zh">运作方式</span></span>
             <h2 style={{ marginTop: 12 }}>Three steps, all on X Layer.</h2>
           </div>
         </div>
@@ -124,7 +125,7 @@ export default function League() {
         <section className="sect">
           <div className="card dark proof">
             <div>
-              <span className="kick" style={{ color: "rgba(255,255,255,.7)" }}>Proof</span>
+              <span className="kick" style={{ color: "rgba(255,255,255,.7)" }}>Proof <span className="zh">链上证明</span></span>
               <h2 style={{ marginTop: 12 }}>Check it on chain.</h2>
               <p>
                 Sworn runs on its own TapeOut processor, created through the TapeOut factory with the BEM fee paid. Every fund is a

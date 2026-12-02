@@ -101,6 +101,7 @@ export default function Launch() {
         <div className="reveal">
           <span className="crumb"><Link to="/">LEAGUE</Link> / LAUNCH A FUND</span>
           <h1 className="hero">Launch a fund.</h1>
+          <p className="zh-hero">选股票、写规则，一分钟发起你的基金。</p>
           <p className="lede" style={{ color: "rgba(255,255,255,.8)", margin: 0 }}>
             Pick the stocks and set the rules once. Sworn etches them into a chip on X Layer, and they can never be changed, not even by you.
           </p>

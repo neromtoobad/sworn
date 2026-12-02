@@ -41,6 +41,7 @@ export default function Lab() {
         <div className="reveal">
           <span className="crumb"><Link to="/">SWORN</Link> / CHIP LAB</span>
           <h1 className="hero">Move a price.<br />Watch the chip decide.</h1>
+          <p className="zh-hero">拖动价格，看芯片逐门做出决定。</p>
           <p className="lede" style={{ color: "rgba(255,255,255,.84)", marginBottom: 22 }}>
             Pick a fund and drag its prices. Its real chip runs gate by gate in your browser, then TapeOut’s own evaluator on
             X Layer answers the same question. Free, and no wallet needed.

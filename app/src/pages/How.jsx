@@ -56,6 +56,7 @@ export default function How() {
         <div className="reveal">
           <span className="crumb"><Link to="/">SWORN</Link> / HOW IT WORKS</span>
           <h1 className="hero">A fund whose rules<br />can’t be taken back.</h1>
+          <p className="zh-hero">规则一旦刻进芯片，就再也收不回。</p>
           <p className="lede" style={{ color: "rgba(255,255,255,.84)" }}>
             Most funds ask you to trust the manager. On Sworn the manager is a chip: its rules are etched at launch and
             run the same way every time, in public, on X Layer.
@@ -70,7 +71,7 @@ export default function How() {
       <section className="sect">
         <div className="sect-head">
           <div>
-            <span className="kick">The loop</span>
+            <span className="kick">The loop <span className="zh">完整流程</span></span>
             <h2 style={{ marginTop: 12 }}>Five steps, all on chain.</h2>
           </div>
         </div>
@@ -88,7 +89,7 @@ export default function How() {
       <section className="sect">
         <div className="sect-head">
           <div>
-            <span className="kick">Inside the chip</span>
+            <span className="kick">Inside the chip <span className="zh">芯片内部</span></span>
             <h2 style={{ marginTop: 12 }}>Prices in, weights out.</h2>
             <p>Every rebalance asks the same question. The chip only answers with gates, so the same prices always give the same answer.</p>
           </div>
@@ -127,7 +128,7 @@ export default function How() {
               {chip.data ? <FundChip circuitId={chip.data.circuitId} size={300} /> : <div className="chip-ph" />}
             </div>
             <div>
-              <span className="kick">A real one</span>
+              <span className="kick">A real one <span className="zh">真实芯片</span></span>
               <h3 style={{ marginTop: 10 }}>{chip.data ? `Chip #${String(chip.data.circuitId)}${chip.data.name ? `, ${chip.data.name}` : ""}` : "Reading a chip from X Layer…"}</h3>
               <p className="muted" style={{ marginTop: 0, lineHeight: 1.5 }}>
                 {chip.data ? `${chip.data.gates} gates, read just now from the Sworn processor. ` : ""}
@@ -142,7 +143,7 @@ export default function How() {
       <section className="sect">
         <div className="sect-head">
           <div>
-            <span className="kick">The promise</span>
+            <span className="kick">The promise <span className="zh">我们的承诺</span></span>
             <h2 style={{ marginTop: 12 }}>What’s locked, and what still moves.</h2>
           </div>
         </div>
@@ -164,7 +165,7 @@ export default function How() {
       <section className="sect">
         <div className="sect-head">
           <div>
-            <span className="kick">Who earns</span>
+            <span className="kick">Who earns <span className="zh">收益归谁</span></span>
             <h2 style={{ marginTop: 12 }}>The chip is the business.</h2>
             <p>Each fund charges a small yearly fee, set at launch (1% on the demo funds), paid in new fund shares.</p>
           </div>
@@ -179,7 +180,7 @@ export default function How() {
       <section className="sect">
         <div className="card dark proof">
           <div>
-            <span className="kick" style={{ color: "rgba(255,255,255,.7)" }}>Don’t trust us</span>
+            <span className="kick" style={{ color: "rgba(255,255,255,.7)" }}>Don’t trust us <span className="zh">不必信任我们</span></span>
             <h2 style={{ marginTop: 12 }}>Check it yourself.</h2>
             <p>
               Every fund page has a Chip Lab, where you move prices and watch the real chip decide while TapeOut’s evaluator on X Layer
@@ -200,7 +201,7 @@ export default function How() {
       </section>
 
       <section className="sect">
-        <div className="sect-head"><div><span className="kick">Questions</span><h2 style={{ marginTop: 12 }}>Short answers.</h2></div></div>
+        <div className="sect-head"><div><span className="kick">Questions <span className="zh">常见问题</span></span><h2 style={{ marginTop: 12 }}>Short answers.</h2></div></div>
         <div className="card faq">
           {FAQ.map(([q, a]) => (
             <details key={q}>

@@ -8,10 +8,12 @@ import How from "./pages/How.jsx";
 import Lab from "./pages/Lab.jsx";
 import Mine from "./pages/Mine.jsx";
 import WalletButton from "./components/WalletButton.jsx";
+import XBand, { XLogo } from "./components/XBand.jsx";
 import { IS_FORK, deployment, addrUrl, DEWEB_NAME, DEWEB_URL, X_URL } from "./lib/config.js";
 import { short } from "./lib/format.js";
 
 export const REPO = "https://github.com/neromtoobad/sworn";
+const DEMO_URL = "https://youtu.be/tn4S-4Q7I-g";
 
 export default function App() {
   const { pathname } = useLocation();
@@ -38,6 +40,7 @@ export default function App() {
         </nav>
         <span className="sp" />
         <span className="live">{IS_FORK ? "LOCAL FORK OF X LAYER" : "LIVE ON X LAYER MAINNET"}</span>
+        <a className="x-btn" href={X_URL} target="_blank" rel="noreferrer" aria-label="Sworn on X (@Swornfund)" title="@Swornfund on X"><XLogo size={15} /></a>
         <WalletButton />
       </header>
 
@@ -58,18 +61,46 @@ export default function App() {
         <Route path="/fork/:address" element={<Fork />} />
       </Routes>
 
+      <XBand />
+
       <footer className="foot">
-        <span>
-          Sworn · built for X Layer TapeOut Accelerate · <a href={REPO} target="_blank" rel="noreferrer"><u>source on GitHub</u></a>
-          {" · "}<a href={X_URL} target="_blank" rel="noreferrer"><u>@Swornfund</u></a>
-          {!IS_FORK && <>{" · "}<a href={DEWEB_URL} target="_blank" rel="noreferrer"><u>on DeWEB</u></a></>}
-        </span>
-        {deployment && (
-          <span className="mono">
-            FACTORY {addrUrl(deployment.factory) ? <a href={addrUrl(deployment.factory)} target="_blank" rel="noreferrer">{short(deployment.factory)}</a> : short(deployment.factory)}
-            {" · "}PROCESSOR {addrUrl(deployment.circuits) ? <a href={addrUrl(deployment.circuits)} target="_blank" rel="noreferrer">{short(deployment.circuits)}</a> : short(deployment.circuits)}
-          </span>
-        )}
+        <div className="foot-brand">
+          <Link to="/" className="brand" aria-label="Sworn home">
+            <svg className="brand-mark" viewBox="0 0 100 100" aria-hidden>
+              <rect width="100" height="100" rx="24" fill="#0D0F12" />
+              <path d="M70 24H40L29 35v4l11 11h20l11 11v4L60 76H30" fill="none" stroke="#F4EFE6" strokeWidth="10" strokeLinejoin="round" />
+              <circle cx="72" cy="24" r="8" fill="#E2591B" /><circle cx="28" cy="76" r="8" fill="#E2591B" />
+            </svg>
+            <span>Sworn</span>
+          </Link>
+          <p>Stock funds that keep their word.<br /><span className="zh">说到做到的股票基金。</span></p>
+          <a className="pill sm" href={X_URL} target="_blank" rel="noreferrer"><XLogo size={13} /> @Swornfund</a>
+        </div>
+        <nav className="foot-col" aria-label="Product">
+          <span className="mono">Product <span className="zh">产品</span></span>
+          <Link to="/">League <span className="zh">排行榜</span></Link>
+          <Link to="/how">How it works <span className="zh">运作方式</span></Link>
+          <Link to="/lab">Chip Lab <span className="zh">芯片实验室</span></Link>
+          <Link to="/launch">Launch a fund <span className="zh">发起基金</span></Link>
+          <Link to="/me">My funds <span className="zh">我的基金</span></Link>
+        </nav>
+        <nav className="foot-col" aria-label="On chain">
+          <span className="mono">On chain <span className="zh">链上</span></span>
+          {!IS_FORK && <a href={DEWEB_URL} target="_blank" rel="noreferrer">DeWEB · {DEWEB_NAME}</a>}
+          {deployment && addrUrl(deployment.factory) && <a href={addrUrl(deployment.factory)} target="_blank" rel="noreferrer">Factory · {short(deployment.factory)}</a>}
+          {deployment && addrUrl(deployment.circuits) && <a href={addrUrl(deployment.circuits)} target="_blank" rel="noreferrer">TapeOut processor · {short(deployment.circuits)}</a>}
+          <a href={`${REPO}/blob/main/JUDGES.md`} target="_blank" rel="noreferrer">The 5-minute check <span className="zh">五分钟核验</span></a>
+        </nav>
+        <nav className="foot-col" aria-label="Community">
+          <span className="mono">Community <span className="zh">社区</span></span>
+          <a href={X_URL} target="_blank" rel="noreferrer">X · @Swornfund</a>
+          <a href={DEMO_URL} target="_blank" rel="noreferrer">Demo video <span className="zh">演示视频</span></a>
+          <a href={REPO} target="_blank" rel="noreferrer">GitHub · source</a>
+        </nav>
+        <div className="foot-base">
+          <span>Built for X Layer × TapeOut Accelerate · <span className="zh">为 X Layer × TapeOut Accelerate 打造</span></span>
+          <span>Rules, not advice. Tokenized stocks can fall. · <span className="zh">规则不是投资建议，代币化股票可能下跌。</span></span>
+        </div>
       </footer>
     </div>
   );

@@ -58,6 +58,7 @@ export default function Mine() {
         <div className="reveal">
           <span className="crumb"><Link to="/">SWORN</Link> / MY FUNDS</span>
           <h1 className="hero">{viewing ? "Their funds" : "My funds"}</h1>
+          <p className="zh-hero">{viewing ? "该地址的基金" : "我的基金"}</p>
           <div className="mono">
             {who ? <>{viewing ? "Viewing " : "Wallet "}{addrUrl(who) ? <a className="u" href={addrUrl(who)} target="_blank" rel="noreferrer">{short(who)}</a> : short(who)}{viewing ? " · read only" : ""}</> : "No wallet connected"}
             {viewing && w.account && <> · <Link className="u" to="/me">back to yours</Link></>}
@@ -91,7 +92,7 @@ export default function Mine() {
           <section className="sect">
             <div className="sect-head">
               <div>
-                <span className="kick">Investments</span>
+                <span className="kick">Investments <span className="zh">投资</span></span>
                 <h2 style={{ marginTop: 12 }}>{viewing ? "Shares held." : "Your shares."}</h2>
                 <p>Each share is worth the fund’s holdings divided by its shares. Withdraw any time from the fund’s page.</p>
               </div>
@@ -121,7 +122,7 @@ export default function Mine() {
           <section className="sect">
             <div className="sect-head">
               <div>
-                <span className="kick">Chips</span>
+                <span className="kick">Chips <span className="zh">芯片</span></span>
                 <h2 style={{ marginTop: 12 }}>{viewing ? "Chips held." : "The chips you hold."}</h2>
                 <p>Holding a fund’s chip NFT earns its creator fee. Forks of a chip pay its holder 20% of theirs.</p>
               </div>
@@ -164,7 +165,7 @@ export default function Mine() {
 
           {d.launched.length > 0 && (
             <section className="sect">
-              <div className="sect-head"><div><span className="kick">Launched</span><h2 style={{ marginTop: 12 }}>{viewing ? "Funds launched." : "Funds you launched."}</h2></div></div>
+              <div className="sect-head"><div><span className="kick">Launched <span className="zh">已发起</span></span><h2 style={{ marginTop: 12 }}>{viewing ? "Funds launched." : "Funds you launched."}</h2></div></div>
               <div className="card" style={{ padding: "18px 12px 6px" }}>
                 <table className="table">
                   <thead><tr><th>FUND</th><th className="right">SIZE</th><th className="right hide-sm">REBALANCES</th><th className="right">CHIP HELD BY</th></tr></thead>

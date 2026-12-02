@@ -32,7 +32,7 @@ export function ChipOwnerCard({ f, w, onDone }) {
 
   return (
     <section className="card">
-      <span className="kick">The chip owns the fund</span>
+      <span className="kick">The chip owns the fund <span className="zh">芯片 NFT 即收费权</span></span>
       <h3 style={{ marginTop: 12 }}>Chip #{String(f.circuitId)} is an NFT. Whoever holds it earns the fee.</h3>
       <p className="muted" style={{ fontSize: 14, marginTop: 0 }}>
         The rules can’t change, so the chip is the strategy and its track record. Sell or give away the NFT and the fee goes with it.
@@ -78,7 +78,7 @@ export function FamilyCard({ f }) {
 
   return (
     <section className="card">
-      <span className="kick">Family</span>
+      <span className="kick">Family <span className="zh">分叉家族</span></span>
       <h3 style={{ marginTop: 12 }}>{f.parent ? "Built on another fund’s chip." : "Fork this fund."}</h3>
       <p className="muted" style={{ fontSize: 14, marginTop: 0 }}>
         A fork keeps this chip inside its own, untouched, through a TapeOut REF, and adds a few rules on top. It only pays for its own gates,

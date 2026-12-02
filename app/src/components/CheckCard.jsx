@@ -106,7 +106,7 @@ export default function CheckCard({ f }) {
     <section className="card" style={{ marginTop: 16 }} id="check">
       <div className="sect-head" style={{ marginBottom: 12 }}>
         <div>
-          <span className="kick">Don’t trust us</span>
+          <span className="kick">Don’t trust us <span className="zh">不必信任我们</span></span>
           <h2 style={{ marginTop: 12 }}>Check it yourself.</h2>
           <p className="muted" style={{ margin: 0, maxWidth: 640 }}>
             Runs in your browser from chain data only: the chip, the rules written at launch and the fund’s own event log.
